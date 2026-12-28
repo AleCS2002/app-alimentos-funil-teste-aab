@@ -55,6 +55,9 @@ Em nenhuma comparação a hipótese nula foi rejeitada.
 - Não detectar diferença não prova que os grupos sejam iguais. No pagamento, o intervalo de confiança de 95% para B menos controles vai de cerca de -3,0 a +1,8 pontos percentuais.
 - O funil não considera a ordem dos eventos de cada usuário.
 
+## Próximos passos
+Repetir o teste A/A/B com uma janela maior, definindo antes o tamanho da amostra, e reconstruir o funil respeitando a ordem dos eventos de cada usuário.
+
 ## Tecnologias
 Python · pandas · Matplotlib · Seaborn · Plotly · statsmodels · Jupyter Notebook
 
@@ -63,6 +66,8 @@ Python · pandas · Matplotlib · Seaborn · Plotly · statsmodels · Jupyter No
 pip install -r requirements.txt
 jupyter notebook analise_funil_teste_aab.ipynb
 ```
+
+Execute os comandos na pasta raiz do repositório, onde também deve ficar `logs_exp_us.csv`.
 
 ## Autor
 **Alexandre de Carvalho Silva** · [GitHub](https://github.com/AleCS2002)
